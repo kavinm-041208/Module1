@@ -19,3 +19,4 @@ Neil Armstrong
 Neil Armstrong
 ~~~
 ## Result
+Thus, the Python program to read a string from the user and print it was written and executed successfully. The input() function always returns the entered value as a string, which is then displayed using print().
