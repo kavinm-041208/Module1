@@ -21,8 +21,7 @@ print(x.real)
 print(x.imag)
 ~~~
 
-## Output
-~~~
+## Output~~~
 3
 4
 (3+4j)
