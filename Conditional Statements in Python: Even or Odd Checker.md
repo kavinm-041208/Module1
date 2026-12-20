@@ -21,5 +21,8 @@ else:
     print("ODD")
 ~~~
 ## Output
-
+~~~
+Enter a number: 8
+EVEN
+~~~
 ## Result
