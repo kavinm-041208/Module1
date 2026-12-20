@@ -13,5 +13,8 @@ print('T')
 print('a')
 ~~~
 ## Output
-
+~~~
+T
+a
+~~~
 ## Result
