@@ -35,3 +35,4 @@ c: 2
 d: 9
 ~~~
 ## Result
+Thus, the Python program to evaluate and print the results of boolean and arithmetic expressions involving True and False was written and executed successfully. In Python, True is treated as 1 and False as 0, so 0 == True gives False, False == False gives True, True + True gives 2, and False + 9 gives 9.
