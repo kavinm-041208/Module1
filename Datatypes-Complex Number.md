@@ -29,3 +29,5 @@ print(x.imag)
 4.0
 ~~~
 ## Result
+
+Thus, the Python program to read two integers, create a complex number from them, and print the complex number along with its real and imaginary parts was written and executed successfully. The real and imag attributes of a complex number are always returned as floats, so the parts print as 3.0 and 4.0.
